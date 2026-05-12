@@ -1,0 +1,340 @@
+
+
+<!-- HERO -->
+<section class="dest-hero">
+  <div class="dest-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&h=500&fit=crop')"></div>
+  <div class="dest-hero-overlay"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-2">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Fixed Departures</li>
+      </ol>
+    </nav>
+    <h1>Fixed Departure Group Tours</h1>
+    <p class="dest-hero-sub">Join like-minded travelers on curated group expeditions with guaranteed dates, expert tour leaders & the best group prices. Small groups, big adventures.</p>
+    <div class="dest-hero-stats"> <span><i class="fas fa-calendar-check"></i> 18 Upcoming Departures</span> <span><i class="fas fa-users"></i> Max 15 per Group</span> <span><i class="fas fa-star"></i> 4.8 Avg Rating</span> <span><i class="fas fa-rupee-sign"></i> Starting ₹12,999</span> </div>
+  </div>
+</section>
+
+
+<!-- MONTH FILTER BAR -->
+<section class="month-filters">
+  <div class="container">
+    <div class="mf-scroll"> <span class="mf-label"><i class="fas fa-calendar-alt"></i> Departs in:</span>
+      <button class="mf-tag active" data-filter="all">All Months <span class="mf-count">18</span></button>
+      <button class="mf-tag" data-filter="may">May 2026 <span class="mf-count">5</span></button>
+      <button class="mf-tag" data-filter="jun">Jun 2026 <span class="mf-count">4</span></button>
+      <button class="mf-tag" data-filter="jul">Jul 2026 <span class="mf-count">3</span></button>
+      <button class="mf-tag" data-filter="aug">Aug 2026 <span class="mf-count">3</span></button>
+      <button class="mf-tag" data-filter="sep">Sep 2026 <span class="mf-count">2</span></button>
+      <button class="mf-tag" data-filter="oct">Oct 2026 <span class="mf-count">1</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="fd-main">
+  <div class="container">
+    <div class="row"> 
+      
+      <!-- SIDEBAR -->
+      <div class="col-lg-3">
+        <div class="sidebar-filters" id="sidebarFilters">
+          <div class="sf-header">
+            <h4><i class="fas fa-sliders-h"></i> Filters</h4>
+            <button class="sf-clear" id="clearFilters">Clear All</button>
+          </div>
+          <div class="sf-group">
+            <label class="sf-label">Sort By</label>
+            <select class="sf-select" id="sortBy">
+              <option value="date-soon">Departure: Soonest</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="duration-short">Duration: Shortest</option>
+              <option value="popular">Most Popular</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+          <div class="sf-group">
+            <label class="sf-label">Destination</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                Sikkim <span class="sf-count">(8)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Darjeeling <span class="sf-count">(4)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Bhutan <span class="sf-count">(3)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Meghalaya <span class="sf-count">(2)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Arunachal <span class="sf-count">(1)</span></label>
+            </div>
+          </div>
+          <div class="sf-group">
+            <label class="sf-label">Budget (per person)</label>
+            <div class="sf-budget-range">
+              <input type="number" placeholder="₹10,000" class="sf-budget-input">
+              <span>to</span>
+              <input type="number" placeholder="₹40,000" class="sf-budget-input">
+            </div>
+          </div>
+          <div class="sf-group">
+            <label class="sf-label">Duration</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                4-5 Days <span class="sf-count">(5)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                6-7 Days <span class="sf-count">(8)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                8-10 Days <span class="sf-count">(4)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                10+ Days <span class="sf-count">(1)</span></label>
+            </div>
+          </div>
+          <div class="sf-group">
+            <label class="sf-label">Availability</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                Available <span class="sf-count">(15)</span></label>
+              <label>
+                <input type="checkbox">
+                Filling Fast <span class="sf-count">(6)</span></label>
+              <label>
+                <input type="checkbox">
+                Almost Full <span class="sf-count">(3)</span></label>
+            </div>
+          </div>
+          <div class="sf-cta">
+            <h5>Prefer a Private Trip?</h5>
+            <p>Can't find your date? We'll arrange a private departure for 4+ travelers.</p>
+            <a href="https://wa.me/919876543210?text=Hi! I'm looking for a private group departure." class="btn btn-sf-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a> <a href="tel:+919876543210" class="btn btn-sf-call"><i class="fas fa-phone-alt"></i> Call Expert</a> </div>
+        </div>
+      </div>
+      
+      <!-- TOUR CARDS -->
+      <div class="col-lg-9">
+        <div class="results-header">
+          <div class="results-count"><span class="results-num">18</span> Upcoming Group Departures</div>
+          <div class="results-view">
+            <button class="view-btn active" data-view="list" title="List"><i class="fas fa-th-list"></i></button>
+            <button class="view-btn" data-view="grid" title="Grid"><i class="fas fa-th-large"></i></button>
+          </div>
+        </div>
+        <div class="fd-cards-list" id="fdCardsList"> 
+          
+          <!-- CARD 1: Bestseller Sikkim -->
+          <div class="fd-card" data-month="may" data-dest="sikkim">
+            <div class="fdc-image"> <img src="assets/img/tour/sikkim1.jpg" alt="Sikkim">
+              <div class="fdc-badges"> <span class="fdc-badge bestseller"><i class="fas fa-fire"></i> Bestseller</span> <span class="fdc-badge guaranteed"><i class="fas fa-check-circle"></i> Guaranteed</span> </div>
+              <button class="fdc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="fdc-img-count"><i class="fas fa-camera"></i> 12</div>
+            </div>
+            <div class="fdc-body">
+              <div class="fdc-category">Group Tour • Sikkim & Darjeeling</div>
+              <h3 class="fdc-title"><a href="fd-details.html">Magical Sikkim & Darjeeling</a></h3>
+              <div class="fdc-rating"><span class="fdc-stars">★★★★★</span> <span class="fdc-score">4.8</span> <span class="fdc-reviews">(126 reviews)</span></div>
+              <div class="fdc-meta">
+                <div class="fdc-meta-item"><i class="fas fa-moon"></i><span>6N / 7D</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-users"></i><span>Max 15</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Tsomgo, Darjeeling</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-utensils"></i><span>Meals Included</span></div>
+              </div>
+              <div class="fdc-highlights"> <span class="fdc-hl"><i class="fas fa-check"></i> Tiger Hill Sunrise</span> <span class="fdc-hl"><i class="fas fa-check"></i> Tsomgo Lake</span> <span class="fdc-hl"><i class="fas fa-check"></i> Rumtek Monastery</span> <span class="fdc-hl"><i class="fas fa-check"></i> Tea Garden</span> </div>
+              <!-- DEPARTURE DATES with SEATS -->
+              <div class="fdc-departures">
+                <div class="fdc-dep-label"><i class="fas fa-calendar-alt"></i> Upcoming Departures</div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">May 15 — May 21</span> <span class="fdc-dep-seats almost-full"><i class="fas fa-fire"></i> 4 seats left</span> <span class="fdc-dep-price">₹18,999</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">May 28 — Jun 3</span> <span class="fdc-dep-seats filling"><i class="fas fa-clock"></i> 8 seats left</span> <span class="fdc-dep-price">₹18,999</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Jun 12 — Jun 18</span> <span class="fdc-dep-seats available"><i class="fas fa-check-circle"></i> 12 seats left</span> <span class="fdc-dep-price">₹17,499</span> </div>
+                <a class="fdc-more-dates">+2 more dates <i class="fas fa-chevron-right"></i></a> </div>
+              <div class="fdc-footer">
+                <div class="fdc-price"> <span class="fdc-price-from">From</span> <span class="fdc-price-original">₹24,999</span> <span class="fdc-price-current">₹17,499</span> <span class="fdc-price-per">/person</span> </div>
+                <div class="fdc-actions"> <a href="fd-details.html" class="btn btn-fdc-view"><i class="fas fa-calendar-check"></i> View Dates</a> <a href="https://wa.me/919876543210" class="btn btn-fdc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 2: North Sikkim -->
+          <div class="fd-card" data-month="may jun" data-dest="sikkim">
+            <div class="fdc-image"> <img src="assets/img/tour/thumb6.jpg" alt="North Sikkim">
+              <div class="fdc-badges"><span class="fdc-badge bestseller"><i class="fas fa-fire"></i> Popular</span></div>
+              <button class="fdc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="fdc-img-count"><i class="fas fa-camera"></i> 10</div>
+            </div>
+            <div class="fdc-body">
+              <div class="fdc-category">Group Tour • North Sikkim</div>
+              <h3 class="fdc-title"><a href="#">North Sikkim Paradise — Lachung & Yumthang</a></h3>
+              <div class="fdc-rating"><span class="fdc-stars">★★★★★</span> <span class="fdc-score">4.9</span> <span class="fdc-reviews">(87 reviews)</span></div>
+              <div class="fdc-meta">
+                <div class="fdc-meta-item"><i class="fas fa-moon"></i><span>5N / 6D</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-users"></i><span>Max 12</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Lachung, Yumthang</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-utensils"></i><span>All Meals</span></div>
+              </div>
+              <div class="fdc-highlights"> <span class="fdc-hl"><i class="fas fa-check"></i> Yumthang Valley</span> <span class="fdc-hl"><i class="fas fa-check"></i> Zero Point</span> <span class="fdc-hl"><i class="fas fa-check"></i> Tsomgo Lake</span> </div>
+              <div class="fdc-departures">
+                <div class="fdc-dep-label"><i class="fas fa-calendar-alt"></i> Upcoming Departures</div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">May 20 — May 25</span> <span class="fdc-dep-seats filling"><i class="fas fa-clock"></i> 5 seats left</span> <span class="fdc-dep-price">₹16,999</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Jun 5 — Jun 10</span> <span class="fdc-dep-seats available"><i class="fas fa-check-circle"></i> 10 seats left</span> <span class="fdc-dep-price">₹15,499</span> </div>
+                <a class="fdc-more-dates">+3 more dates <i class="fas fa-chevron-right"></i></a> </div>
+              <div class="fdc-footer">
+                <div class="fdc-price"><span class="fdc-price-from">From</span><span class="fdc-price-original">₹21,999</span><span class="fdc-price-current">₹15,499</span><span class="fdc-price-per">/person</span></div>
+                <div class="fdc-actions"><a href="#" class="btn btn-fdc-view"><i class="fas fa-calendar-check"></i> View Dates</a><a href="https://wa.me/919876543210" class="btn btn-fdc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 3: Bhutan -->
+          <div class="fd-card" data-month="may jun" data-dest="bhutan">
+            <div class="fdc-image"> <img src="assets/img/tour/bhutan.jpg" alt="Bhutan">
+              <div class="fdc-badges"><span class="fdc-badge new-batch"><i class="fas fa-sparkles"></i> Premium</span></div>
+              <button class="fdc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="fdc-img-count"><i class="fas fa-camera"></i> 14</div>
+            </div>
+            <div class="fdc-body">
+              <div class="fdc-category">Group Tour • Bhutan</div>
+              <h3 class="fdc-title"><a href="#">Magical Bhutan Explorer</a></h3>
+              <div class="fdc-rating"><span class="fdc-stars">★★★★★</span> <span class="fdc-score">4.9</span> <span class="fdc-reviews">(64 reviews)</span></div>
+              <div class="fdc-meta">
+                <div class="fdc-meta-item"><i class="fas fa-moon"></i><span>5N / 6D</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-users"></i><span>Max 10</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Thimphu, Paro, Punakha</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-utensils"></i><span>All Meals</span></div>
+              </div>
+              <div class="fdc-highlights"> <span class="fdc-hl"><i class="fas fa-check"></i> Tiger's Nest</span> <span class="fdc-hl"><i class="fas fa-check"></i> Punakha Dzong</span> <span class="fdc-hl"><i class="fas fa-check"></i> Dochula Pass</span> </div>
+              <div class="fdc-departures">
+                <div class="fdc-dep-label"><i class="fas fa-calendar-alt"></i> Upcoming Departures</div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">May 22 — May 27</span> <span class="fdc-dep-seats almost-full"><i class="fas fa-fire"></i> 2 seats left</span> <span class="fdc-dep-price">₹34,999</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Jun 15 — Jun 20</span> <span class="fdc-dep-seats available"><i class="fas fa-check-circle"></i> 8 seats left</span> <span class="fdc-dep-price">₹32,999</span> </div>
+              </div>
+              <div class="fdc-footer">
+                <div class="fdc-price"><span class="fdc-price-from">From</span><span class="fdc-price-original">₹42,999</span><span class="fdc-price-current">₹32,999</span><span class="fdc-price-per">/person</span></div>
+                <div class="fdc-actions"><a href="#" class="btn btn-fdc-view"><i class="fas fa-calendar-check"></i> View Dates</a><a href="https://wa.me/919876543210" class="btn btn-fdc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 4: Meghalaya -->
+          <div class="fd-card" data-month="jun jul" data-dest="meghalaya">
+            <div class="fdc-image"> <img src="assets/img/tour/Meghalaya1.jpg" alt="Meghalaya">
+              <div class="fdc-badges"><span class="fdc-badge bestseller"><i class="fas fa-arrow-trend-up"></i> Trending</span></div>
+              <button class="fdc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="fdc-img-count"><i class="fas fa-camera"></i> 11</div>
+            </div>
+            <div class="fdc-body">
+              <div class="fdc-category">Group Tour • Meghalaya</div>
+              <h3 class="fdc-title"><a href="#">Meghalaya — Abode of Clouds</a></h3>
+              <div class="fdc-rating"><span class="fdc-stars">★★★★½</span> <span class="fdc-score">4.7</span> <span class="fdc-reviews">(93 reviews)</span></div>
+              <div class="fdc-meta">
+                <div class="fdc-meta-item"><i class="fas fa-moon"></i><span>5N / 6D</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-users"></i><span>Max 15</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Shillong, Cherrapunji, Dawki</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-utensils"></i><span>Breakfast + Dinner</span></div>
+              </div>
+              <div class="fdc-highlights"> <span class="fdc-hl"><i class="fas fa-check"></i> Living Root Bridges</span> <span class="fdc-hl"><i class="fas fa-check"></i> Dawki River</span> <span class="fdc-hl"><i class="fas fa-check"></i> Nohkalikai Falls</span> </div>
+              <div class="fdc-departures">
+                <div class="fdc-dep-label"><i class="fas fa-calendar-alt"></i> Upcoming Departures</div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Jun 8 — Jun 13</span> <span class="fdc-dep-seats filling"><i class="fas fa-clock"></i> 7 seats left</span> <span class="fdc-dep-price">₹15,499</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Jul 3 — Jul 8</span> <span class="fdc-dep-seats available"><i class="fas fa-check-circle"></i> 14 seats left</span> <span class="fdc-dep-price">₹13,999</span> </div>
+              </div>
+              <div class="fdc-footer">
+                <div class="fdc-price"><span class="fdc-price-from">From</span><span class="fdc-price-original">₹19,999</span><span class="fdc-price-current">₹13,999</span><span class="fdc-price-per">/person</span></div>
+                <div class="fdc-actions"><a href="#" class="btn btn-fdc-view"><i class="fas fa-calendar-check"></i> View Dates</a><a href="https://wa.me/919876543210" class="btn btn-fdc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 5: Darjeeling Short -->
+          <div class="fd-card" data-month="may aug" data-dest="darjeeling">
+            <div class="fdc-image"> <img src="assets/img/tour/darjeeling1.jpg" alt="Darjeeling">
+              <div class="fdc-badges"><span class="fdc-badge guaranteed"><i class="fas fa-check-circle"></i> Guaranteed</span></div>
+              <button class="fdc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="fdc-img-count"><i class="fas fa-camera"></i> 9</div>
+            </div>
+            <div class="fdc-body">
+              <div class="fdc-category">Group Tour • Darjeeling</div>
+              <h3 class="fdc-title"><a href="#">Darjeeling Weekend Escape</a></h3>
+              <div class="fdc-rating"><span class="fdc-stars">★★★★★</span> <span class="fdc-score">4.8</span> <span class="fdc-reviews">(156 reviews)</span></div>
+              <div class="fdc-meta">
+                <div class="fdc-meta-item"><i class="fas fa-moon"></i><span>3N / 4D</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-users"></i><span>Max 15</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Darjeeling, Tiger Hill</span></div>
+                <div class="fdc-meta-item"><i class="fas fa-utensils"></i><span>Breakfast + Dinner</span></div>
+              </div>
+              <div class="fdc-highlights"> <span class="fdc-hl"><i class="fas fa-check"></i> Tiger Hill</span> <span class="fdc-hl"><i class="fas fa-check"></i> Toy Train</span> <span class="fdc-hl"><i class="fas fa-check"></i> Tea Estate</span> </div>
+              <div class="fdc-departures">
+                <div class="fdc-dep-label"><i class="fas fa-calendar-alt"></i> Upcoming Departures</div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">May 16 — May 19</span> <span class="fdc-dep-seats almost-full"><i class="fas fa-fire"></i> 3 seats left</span> <span class="fdc-dep-price">₹12,999</span> </div>
+                <div class="fdc-dep-row"> <span class="fdc-dep-date">Aug 1 — Aug 4</span> <span class="fdc-dep-seats available"><i class="fas fa-check-circle"></i> 15 seats left</span> <span class="fdc-dep-price">₹11,499</span> </div>
+                <a class="fdc-more-dates">+4 more dates <i class="fas fa-chevron-right"></i></a> </div>
+              <div class="fdc-footer">
+                <div class="fdc-price"><span class="fdc-price-from">From</span><span class="fdc-price-original">₹16,999</span><span class="fdc-price-current">₹11,499</span><span class="fdc-price-per">/person</span></div>
+                <div class="fdc-actions"><a href="#" class="btn btn-fdc-view"><i class="fas fa-calendar-check"></i> View Dates</a><a href="https://wa.me/919876543210" class="btn btn-fdc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end fd-cards-list --> 
+        
+        <!-- PAGINATION -->
+        <div class="pagination-bar">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn next"><i class="fas fa-chevron-right"></i> Next</button>
+        </div>
+        
+        <!-- EXPERT CTA -->
+        <div class="expert-cta-card">
+          <div class="expert-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Expert"></div>
+          <div class="expert-info">
+            <h4>Talk to Our Group Tour Specialist</h4>
+            <p class="expert-name">Tenzing Sherpa — 8+ years leading NE India group tours</p>
+            <p class="expert-desc">Get the best departure date, early-bird offers, and group discount information.</p>
+            <div class="expert-stats"> <span><i class="fas fa-suitcase"></i> 500+ groups led</span> <span><i class="fas fa-star"></i> 4.9 rating</span> <span><i class="fas fa-clock"></i> Responds in 15 min</span> </div>
+          </div>
+          <div class="expert-actions"> <a href="https://wa.me/919876543210" class="btn btn-expert-wa" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a> <a href="tel:+919876543210" class="btn btn-expert-call"><i class="fas fa-phone-alt"></i> Call Now</a> </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNIZED BY -->
+<section class="recognized-section">
+  <div class="container">
+    <h2 class="recognized-title">Recognized & Trusted By</h2>
+    <p class="recognized-subtitle">Proud members and recognized partners of leading travel organizations</p>
+    <div class="recognized-logos">
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/ehtro.png" alt="img"/></div>
+        <span>ehtro</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/hhtdn.jpg" alt="img"/></div>
+        <span>hhtdn</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/wbt.png" alt="img"/></div>
+        <span>WB tourism</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/taas.jpg" alt="img"/></div>
+        <span>taas</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/Sikkim-Tourism.png" alt="img"/></div>
+        <span>Sikkim Tourism</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/taab.jpg" alt="img"/></div>
+        <span>taab</span></div>
+    </div>
+  </div>
+</section>

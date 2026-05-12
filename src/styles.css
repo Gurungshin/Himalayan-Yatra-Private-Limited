@@ -1,1 +1,187 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+.marcellus-regular {
+  font-family: "Marcellus", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ── CSS Variables ────────────────────────── */
+:root {
+    --red: #E50914;
+    --red-dark: #C20710;
+    --red-light: #FF6B6B;
+    --blue: #1E3A8A;
+    --blue-light: #2563EB;
+    --blue-pale: #60A5FA;
+    --bg: #FAF8F5;
+    --bg-warm: #FFF8F0;
+    --bg-pink: #FFF5F5;
+    --text-dark: #1A1A2E;
+    --text-body: #4A4A5A;
+    --text-muted: #8A8A9A;
+    --border: #E8E8EE;
+    --border-light: #F0F0F5;
+    --card-shadow: 0 8px 32px rgba(30, 58, 138, 0.08);
+    --card-shadow-hover: 0 16px 48px rgba(30, 58, 138, 0.14);
+    --radius: 16px;
+    --radius-lg: 24px;
+    --radius-pill: 100px;
+    --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+     --primary: #E50914;
+    --primary-dark: #C50710;
+    --primary-glow: rgba(229,9,20,0.12);
+    --secondary: #1E3A8A;
+    --secondary-light: #2B4FAF;
+    --accent: #F59E0B;
+    --accent-warm: #D97706;
+    --bg-light: #FAFAF5;
+    --bg-card: #FFFFFF;
+    --text-dark: #1A1A2E;
+    --text-body: #4A4A5A;
+    --text-muted: #8A8A9A;
+    --border: #E8E8ED;
+    --border-light: #F2F2F7;
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+    --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-2xl: 28px;
+    --font-display: 'Cormorant Garamond',Georgia,serif;
+    --font-body: 'Outfit',-apple-system,sans-serif;
+    --ease: cubic-bezier(0.16,1,0.3,1)
+}
+
+/* ── Reset & Base ─────────────────────────── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-dark);
+    background: var(--bg);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+h1, h2, h3, h4, h5 {/* font-family: 'Playfair Display', Georgia, serif; *//* font-family: "Sirin Stencil", sans-serif; */line-height: 1.2;}
+img { max-width: 100%; height: auto; }
+a { text-decoration: none; transition: var(--transition); }
+.section { padding: 80px 0; }
+.text-accent { color: var(--red); }
+
+/* ── Section Titles ───────────────────────── */
+.section-title {font-size: 2.5rem;font-weight: 500;margin-bottom: 6px;/* font-family: "Sirin Stencil", sans-serif; */font-family: "Marcellus", serif;}
+.section-subtitle {font-size: 1.05rem;color: var(--text-muted);margin-bottom: 0;letter-spacing: 1.5px;font-weight: 300;}
+.section-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 32px; flex-wrap: wrap; gap: 16px;
+}
+
+/* ── Buttons ──────────────────────────────── */
+.btn-red {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--red), var(--red-dark));
+    color: #fff;
+    padding: 13px 30px;
+    border-radius: 50px;
+    font-weight: 300;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    border: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(229, 9, 20, 0.25);
+    transition: var(--transition);
+}
+.btn-red:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(229, 9, 20, 0.35); color: #fff; }
+
+.btn-blue {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--blue), var(--blue-light));
+    color: #fff;
+    padding: 13px 30px;
+    border-radius: 50px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;    text-transform: uppercase;
+    box-shadow: 0 4px 20px rgba(30, 58, 138, 0.25);
+    transition: var(--transition);
+}
+.btn-blue:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(30, 58, 138, 0.35); color: #fff; }
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 2px solid var(--blue);
+    color: var(--blue);
+    background: transparent;
+    padding: 11px 26px;
+    border-radius: 50px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    /* text-transform: uppercase; */
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+.btn-outline:hover { background: var(--blue); color: #fff; transform: translateY(-2px); }
+.btn-outline.btn-sm { padding: 7px 18px; font-size: 0.82rem; }
+
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #25D366;
+    color: #fff;
+    padding: 13px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+.btn-whatsapp:hover { background: #20BD5A; color: #fff; transform: translateY(-2px); }
+
+.btn-glass {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    padding: 13px 28px;
+    border-radius: 50px;
+    font-weight: 400;
+    font-size: 0.95rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+.btn-glass:hover { background: rgba(255, 255, 255, 0.2); color: #fff; transform: translateY(-2px); }
+
+/* Scroll Arrows */
+.scroll-arrows { display: flex; gap: 8px; }
+.scroll-btn {
+    width: 40px; height: 40px; border-radius: 50%; background: #fff;
+    border: 1.5px solid var(--border); display: inline-flex; align-items: center;
+    justify-content: center; cursor: pointer; transition: var(--transition);
+    color: var(--text-dark); font-size: 1rem;
+}
+.scroll-btn:hover { background: var(--blue); color: #fff; border-color: var(--blue); }

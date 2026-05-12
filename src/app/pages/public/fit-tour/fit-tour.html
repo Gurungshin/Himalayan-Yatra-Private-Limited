@@ -1,0 +1,452 @@
+
+<!-- DESTINATION HERO BANNER -->
+<section class="dest-hero">
+  <div class="dest-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1600&h=500&fit=crop')"></div>
+  <div class="dest-hero-overlay"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-2">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="#">Destinations</a></li>
+        <li class="breadcrumb-item active">Sikkim</li>
+      </ol>
+    </nav>
+    <h1>Sikkim Custom Tours & Packages</h1>
+    <p class="dest-hero-sub">Handcraft your dream Sikkim holiday — choose your dates, hotels, activities & pace. Fully customizable FIT packages designed just for you.</p>
+    <div class="dest-hero-stats"> <span><i class="fas fa-suitcase-rolling"></i> 24 Packages</span> <span><i class="fas fa-star"></i> 4.8 Avg Rating</span> <span><i class="fas fa-users"></i> 3200+ Travelers</span> <span><i class="fas fa-rupee-sign"></i> Starting ₹8,999</span> </div>
+  </div>
+</section>
+
+<!-- QUICK FILTER TAGS -->
+<section class="quick-filters">
+  <div class="container">
+    <div class="qf-scroll">
+      <button class="qf-tag active" data-filter="all">All Packages</button>
+      <button class="qf-tag" data-filter="honeymoon"><i class="fas fa-heart"></i> Honeymoon</button>
+      <button class="qf-tag" data-filter="family"><i class="fas fa-users"></i> Family</button>
+      <button class="qf-tag" data-filter="adventure"><i class="fas fa-hiking"></i> Adventure</button>
+      <button class="qf-tag" data-filter="budget"><i class="fas fa-wallet"></i> Budget</button>
+      <button class="qf-tag" data-filter="luxury"><i class="fas fa-gem"></i> Luxury</button>
+      <button class="qf-tag" data-filter="solo"><i class="fas fa-user"></i> Solo</button>
+      <button class="qf-tag" data-filter="spiritual"><i class="fas fa-om"></i> Spiritual</button>
+    </div>
+  </div>
+</section>
+<!-- MAIN CONTENT -->
+<section class="srp-main">
+  <div class="container">
+    <div class="row"> 
+      
+      <!-- SIDEBAR FILTERS -->
+      <div class="col-lg-3">
+        <div class="sidebar-filters" id="sidebarFilters">
+          <div class="sf-header">
+            <h4><i class="fas fa-sliders-h"></i> Filters</h4>
+            <button class="sf-clear" id="clearFilters">Clear All</button>
+          </div>
+          
+          <!-- Sort -->
+          <div class="sf-group">
+            <label class="sf-label">Sort By</label>
+            <select class="sf-select" id="sortBy">
+              <option value="popular">Most Popular</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="duration-short">Duration: Shortest</option>
+              <option value="duration-long">Duration: Longest</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+          
+          <!-- Duration -->
+          <div class="sf-group">
+            <label class="sf-label">Duration</label>
+            <div class="sf-range-display"><span id="durMin">1</span> - <span id="durMax">15</span> days</div>
+            <input type="range" class="sf-range" id="durRange" min="1" max="15" value="15">
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                1-3 Days <span class="sf-count">(6)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                4-6 Days <span class="sf-count">(10)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                7-10 Days <span class="sf-count">(5)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                10+ Days <span class="sf-count">(3)</span></label>
+            </div>
+          </div>
+          
+          <!-- Budget -->
+          <div class="sf-group">
+            <label class="sf-label">Budget (per person)</label>
+            <div class="sf-budget-range">
+              <input type="number" placeholder="₹5,000" class="sf-budget-input" id="budgetMin">
+              <span>to</span>
+              <input type="number" placeholder="₹50,000" class="sf-budget-input" id="budgetMax">
+            </div>
+          </div>
+          
+          <!-- Regions -->
+          <div class="sf-group">
+            <label class="sf-label">Regions</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                Gangtok <span class="sf-count">(18)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                North Sikkim <span class="sf-count">(12)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Pelling <span class="sf-count">(8)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Ravangla <span class="sf-count">(5)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Namchi <span class="sf-count">(4)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Yuksom <span class="sf-count">(3)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Lachung <span class="sf-count">(10)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Lachen <span class="sf-count">(8)</span></label>
+            </div>
+          </div>
+          
+          <!-- Hotel Star -->
+          <div class="sf-group">
+            <label class="sf-label">Hotel Category</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox" checked>
+                Budget (2-Star) <span class="sf-count">(5)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Standard (3-Star) <span class="sf-count">(12)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Deluxe (4-Star) <span class="sf-count">(6)</span></label>
+              <label>
+                <input type="checkbox" checked>
+                Luxury (5-Star) <span class="sf-count">(1)</span></label>
+            </div>
+          </div>
+          
+          <!-- Travel Theme -->
+          <div class="sf-group">
+            <label class="sf-label">Travel Theme</label>
+            <div class="sf-checkboxes">
+              <label>
+                <input type="checkbox">
+                Honeymoon <span class="sf-count">(6)</span></label>
+              <label>
+                <input type="checkbox">
+                Family <span class="sf-count">(8)</span></label>
+              <label>
+                <input type="checkbox">
+                Adventure <span class="sf-count">(5)</span></label>
+              <label>
+                <input type="checkbox">
+                Solo Travel <span class="sf-count">(4)</span></label>
+              <label>
+                <input type="checkbox">
+                Spiritual <span class="sf-count">(3)</span></label>
+              <label>
+                <input type="checkbox">
+                Photography <span class="sf-count">(2)</span></label>
+            </div>
+          </div>
+          
+          <!-- Must-See Places -->
+          <div class="sf-group">
+            <label class="sf-label">Must-See Places</label>
+            <div class="sf-tags"> <a href="#" class="sf-tag-link">Tsomgo Lake</a> <a href="#" class="sf-tag-link">Nathula Pass</a> <a href="#" class="sf-tag-link">Yumthang Valley</a> <a href="#" class="sf-tag-link">Gurudongmar Lake</a> <a href="#" class="sf-tag-link">MG Marg</a> <a href="#" class="sf-tag-link">Pelling Skywalk</a> <a href="#" class="sf-tag-link">Rumtek Monastery</a> <a href="#" class="sf-tag-link">Zuluk</a> </div>
+          </div>
+          
+          <!-- Enquiry CTA in sidebar -->
+          <div class="sf-cta">
+            <h5>Can't find what you need?</h5>
+            <p>We'll build your perfect Sikkim trip from scratch.</p>
+            <a href="https://wa.me/919876543210?text=Hi! I need a custom Sikkim tour package." class="btn btn-sf-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Customize on WhatsApp</a> <a href="tel:+919876543210" class="btn btn-sf-call"><i class="fas fa-phone-alt"></i> Call Expert</a> </div>
+        </div>
+      </div>
+      
+      <!-- TOUR CARDS -->
+      <div class="col-lg-9">
+        <div class="results-header">
+          <div class="results-count"><span class="results-num">24</span> Custom Packages found for <strong>Sikkim</strong></div>
+          <div class="results-view">
+            <button class="view-btn active" data-view="list" title="List View"><i class="fas fa-th-list"></i></button>
+            <button class="view-btn" data-view="grid" title="Grid View"><i class="fas fa-th-large"></i></button>
+          </div>
+        </div>
+        <div class="tour-cards-list" id="tourCardsList"> 
+          <!-- CARD 1 -->
+          <div class="tour-card" data-theme="honeymoon family" data-duration="6" data-price="18999" data-region="gangtok pelling">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1600402808924-9c591a6dace8?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sikkim Honeymoon">
+              <div class="tc-badges"> <span class="tc-badge bestseller"><i class="fas fa-fire"></i> Bestseller</span> <span class="tc-badge customizable"><i class="fas fa-magic"></i> Customizable</span> </div>
+              <button class="tc-wishlist" title="Save to Wishlist"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 12</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Honeymoon Special</div>
+              <h3 class="tc-title"><a href="tour-details.html">Romantic Sikkim & Darjeeling Getaway</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> <span class="tc-score">4.8</span> <span class="tc-reviews">(142 reviews)</span></div>
+              <p class="tc-review-quote">"The Pelling skywalk and Tsomgo Lake were breathtaking! Our guide made everything so special for our honeymoon." <span class="tc-reviewer">— Priya & Rahul, Mar 2026</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>5N / 6D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Pelling, Darjeeling</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>3-Star Hotels</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>Breakfast + Dinner</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Tsomgo Lake</span> <span class="tc-hl"><i class="fas fa-check"></i> Pelling Skywalk</span> <span class="tc-hl"><i class="fas fa-check"></i> MG Marg</span> <span class="tc-hl"><i class="fas fa-check"></i> Tiger Hill</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹24,999</span> <span class="tc-price-current">₹18,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="FitDetails" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 2 -->
+          <div class="tour-card" data-theme="adventure" data-duration="7" data-price="22999" data-region="gangtok lachung lachen">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1632407575668-c956f851c3d7?q=80&w=1096&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="North Sikkim">
+              <div class="tc-badges"> <span class="tc-badge trending"><i class="fas fa-arrow-trend-up"></i> Trending</span> </div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 15</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Adventure & Nature</div>
+              <h3 class="tc-title"><a href="#">Complete North Sikkim Explorer</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="tc-score">4.9</span> <span class="tc-reviews">(98 reviews)</span></div>
+              <p class="tc-review-quote">"Gurudongmar Lake is the most beautiful place I've ever seen. Zero Point was unreal!" <span class="tc-reviewer">— Amit S., Nov 2025</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>6N / 7D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Lachung, Lachen, Yumthang</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>3-Star Hotels + Homestay</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>All Meals</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Yumthang Valley</span> <span class="tc-hl"><i class="fas fa-check"></i> Gurudongmar Lake</span> <span class="tc-hl"><i class="fas fa-check"></i> Zero Point</span> <span class="tc-hl"><i class="fas fa-check"></i> Kala Pathar</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹28,999</span> <span class="tc-price-current">₹22,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 3 -->
+          <div class="tour-card" data-theme="budget solo" data-duration="4" data-price="8999" data-region="gangtok">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1707202319657-0d2f0e54cf2d?q=80&w=1071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gangtok">
+              <div class="tc-badges"> <span class="tc-badge budget"><i class="fas fa-bolt"></i> Budget Pick</span> </div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 8</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Budget Friendly</div>
+              <h3 class="tc-title"><a href="#">Gangtok Essentials — Quick Escape</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="tc-score">4.3</span> <span class="tc-reviews">(65 reviews)</span></div>
+              <p class="tc-review-quote">"Perfect for a quick getaway. Covered all major spots at an amazing price!" <span class="tc-reviewer">— Sneha K., Jan 2026</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>3N / 4D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Tsomgo, Baba Mandir</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>2-Star Hotel</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>Breakfast Only</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> MG Marg</span> <span class="tc-hl"><i class="fas fa-check"></i> Tsomgo Lake</span> <span class="tc-hl"><i class="fas fa-check"></i> Baba Mandir</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹12,999</span> <span class="tc-price-current">₹8,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 4 -->
+          <div class="tour-card" data-theme="luxury honeymoon" data-duration="8" data-price="45999" data-region="gangtok pelling ravangla">
+            <div class="tc-image"> <img src="https://plus.unsplash.com/premium_photo-1697729690458-2d64ca777c04?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Luxury Sikkim">
+              <div class="tc-badges"> <span class="tc-badge luxury-badge"><i class="fas fa-crown"></i> Luxury</span> </div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 20</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Luxury Collection</div>
+              <h3 class="tc-title"><a href="#">Royal Sikkim — Premium Heritage Tour</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="tc-score">5.0</span> <span class="tc-reviews">(28 reviews)</span></div>
+              <p class="tc-review-quote">"The 5-star hotels, private guide, and helicopter ride to Gangtok made this a trip of a lifetime." <span class="tc-reviewer">— Vikram & Nisha, Dec 2025</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>7N / 8D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Pelling, Ravangla, Namchi</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>5-Star Luxury Resorts</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>All Meals + Candle Dinner</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Private Guide</span> <span class="tc-hl"><i class="fas fa-check"></i> Spa & Wellness</span> <span class="tc-hl"><i class="fas fa-check"></i> Helicopter Transfer</span> <span class="tc-hl"><i class="fas fa-check"></i> Buddha Park</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹59,999</span> <span class="tc-price-current">₹45,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 5 -->
+          <div class="tour-card" data-theme="family" data-duration="7" data-price="16999" data-region="gangtok darjeeling">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1637737118663-f1a53ee1d5a7?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Family Sikkim">
+              <div class="tc-badges"> <span class="tc-badge family-badge"><i class="fas fa-users"></i> Family Favorite</span> </div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 14</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Family Special</div>
+              <h3 class="tc-title"><a href="#">Sikkim Darjeeling Family Adventure</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> <span class="tc-score">4.7</span> <span class="tc-reviews">(89 reviews)</span></div>
+              <p class="tc-review-quote">"Kids loved the toy train and yak ride. Perfectly paced for our family of 5." <span class="tc-reviewer">— Meena family, Feb 2026</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>6N / 7D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Tsomgo, Darjeeling</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>3-Star Family Rooms</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>Breakfast + Dinner</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Toy Train</span> <span class="tc-hl"><i class="fas fa-check"></i> Tiger Hill</span> <span class="tc-hl"><i class="fas fa-check"></i> Tea Garden</span> <span class="tc-hl"><i class="fas fa-check"></i> Yak Ride</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹22,999</span> <span class="tc-price-current">₹16,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 6 -->
+          <div class="tour-card" data-theme="spiritual" data-duration="5" data-price="14999" data-region="gangtok ravangla namchi">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1706778442454-fc151a3b07e1?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Spiritual Sikkim">
+              <div class="tc-badges"> <span class="tc-badge spiritual-badge"><i class="fas fa-om"></i> Spiritual</span> </div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 10</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Spiritual & Wellness</div>
+              <h3 class="tc-title"><a href="#">Sacred Sikkim — Monastery Trail</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> <span class="tc-score">4.6</span> <span class="tc-reviews">(42 reviews)</span></div>
+              <p class="tc-review-quote">"The Buddha Park at Ravangla and Rumtek Monastery brought such peace. A soul-cleansing trip." <span class="tc-reviewer">— Deepa M., Oct 2025</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>4N / 5D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Rumtek, Ravangla, Namchi</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>3-Star + Monastery Stay</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>All Meals (Veg)</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Rumtek Monastery</span> <span class="tc-hl"><i class="fas fa-check"></i> Buddha Park</span> <span class="tc-hl"><i class="fas fa-check"></i> Namchi Chardham</span> <span class="tc-hl"><i class="fas fa-check"></i> Meditation</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹19,999</span> <span class="tc-price-current">₹14,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          <!-- CARD 7 -->
+          <div class="tour-card" data-theme="adventure" data-duration="10" data-price="35999" data-region="gangtok lachung lachen pelling">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1573398643956-2b9e6ade3456?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Complete Sikkim">
+              <div class="tc-badges"><span class="tc-badge bestseller"><i class="fas fa-fire"></i> Top Rated</span></div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 22</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Grand Tour</div>
+              <h3 class="tc-title"><a href="#">Complete Sikkim Grand Circuit</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="tc-score">4.9</span> <span class="tc-reviews">(56 reviews)</span></div>
+              <p class="tc-review-quote">"10 days of pure magic — from Gurudongmar to Pelling Skywalk, this covers EVERYTHING!" <span class="tc-reviewer">— Rajesh P., Mar 2026</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>9N / 10D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Lachung, Lachen, Pelling, Ravangla</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>3-Star Handpicked</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>All Meals Included</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Gurudongmar</span> <span class="tc-hl"><i class="fas fa-check"></i> Yumthang</span> <span class="tc-hl"><i class="fas fa-check"></i> Pelling</span> <span class="tc-hl"><i class="fas fa-check"></i> Ravangla</span> <span class="tc-hl">+4 more</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹44,999</span> <span class="tc-price-current">₹35,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- CARD 8 -->
+          <div class="tour-card" data-theme="solo adventure" data-duration="5" data-price="11999" data-region="gangtok zuluk">
+            <div class="tc-image"> <img src="https://images.unsplash.com/photo-1666327803436-a603bf1f275b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Solo Sikkim">
+              <div class="tc-badges"><span class="tc-badge trending"><i class="fas fa-arrow-trend-up"></i> New</span></div>
+              <button class="tc-wishlist" title="Save"><i class="far fa-heart"></i></button>
+              <div class="tc-img-count"><i class="fas fa-camera"></i> 9</div>
+            </div>
+            <div class="tc-body">
+              <div class="tc-category">Solo Backpacker</div>
+              <h3 class="tc-title"><a href="#">Silk Route & Zuluk — Off The Grid</a></h3>
+              <div class="tc-rating"><span class="tc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span> <span class="tc-score">4.7</span> <span class="tc-reviews">(37 reviews)</span></div>
+              <p class="tc-review-quote">"The 32 hairpin bends and sunrise at Thambi View Point — absolutely unreal experience!" <span class="tc-reviewer">— Karan D., Feb 2026</span></p>
+              <div class="tc-meta">
+                <div class="tc-meta-item"><i class="fas fa-moon"></i><span>4N / 5D</span></div>
+                <div class="tc-meta-item"><i class="fas fa-map-marker-alt"></i><span>Gangtok, Zuluk, Nathang, Kupup</span></div>
+                <div class="tc-meta-item"><i class="fas fa-hotel"></i><span>Homestay + Camps</span></div>
+                <div class="tc-meta-item"><i class="fas fa-utensils"></i><span>All Meals</span></div>
+              </div>
+              <div class="tc-highlights"> <span class="tc-hl"><i class="fas fa-check"></i> Silk Route</span> <span class="tc-hl"><i class="fas fa-check"></i> Zuluk Loops</span> <span class="tc-hl"><i class="fas fa-check"></i> Thambi View</span> <span class="tc-hl"><i class="fas fa-check"></i> Kupup Lake</span> </div>
+              <div class="tc-footer">
+                <div class="tc-price"> <span class="tc-price-from">From</span> <span class="tc-price-original">₹15,999</span> <span class="tc-price-current">₹11,999</span> <span class="tc-price-per">/person</span> </div>
+                <div class="tc-actions"> <a href="#" class="btn btn-tc-view">View & Customize</a> <a href="https://wa.me/919876543210" class="btn btn-tc-wa" target="_blank"><i class="fab fa-whatsapp"></i></a> </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end tour-cards-list --> 
+        
+        <!-- PAGINATION -->
+        <div class="pagination-bar">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn next"><i class="fas fa-chevron-right"></i> Next</button>
+        </div>
+        
+        <!-- EXPERT CTA -->
+        <div class="expert-cta-card">
+          <div class="expert-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Expert"></div>
+          <div class="expert-info">
+            <h4>Talk to Our Sikkim Expert</h4>
+            <p class="expert-name">Tenzing Sherpa — 8+ years exploring Northeast India</p>
+            <p class="expert-desc">Get personalized recommendations, hidden gems, and the best deals on your custom Sikkim tour.</p>
+            <div class="expert-stats"> <span><i class="fas fa-suitcase"></i> 500+ trips planned</span> <span><i class="fas fa-star"></i> 4.9 rating</span> <span><i class="fas fa-clock"></i> Responds in 30 min</span> </div>
+          </div>
+          <div class="expert-actions"> <a href="https://wa.me/919876543210" class="btn btn-expert-wa" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a> <a href="tel:+919876543210" class="btn btn-expert-call"><i class="fas fa-phone-alt"></i> Call Now</a> </div>
+        </div>
+      </div>
+      <!-- end col-lg-9 --> 
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNIZED BY -->
+<section class="recognized-section">
+  <div class="container">
+    <h2 class="recognized-title">Recognized & Trusted By</h2>
+    <p class="recognized-subtitle">Proud members and recognized partners of leading travel organizations</p>
+    <div class="recognized-logos">
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/ehtro.png" alt="img"/></div>
+        <span>ehtro</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/hhtdn.jpg" alt="img"/></div>
+        <span>hhtdn</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/wbt.png" alt="img"/></div>
+        <span>WB tourism</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/taas.jpg" alt="img"/></div>
+        <span>taas</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/Sikkim-Tourism.png" alt="img"/></div>
+        <span>Sikkim Tourism</span></div>
+      <div class="recog-logo">
+        <div class="recog-logo-icon"><img src="assets/img/tour/taab.jpg" alt="img"/></div>
+        <span>taab</span></div>
+    </div>
+  </div>
+</section>
+
